@@ -1,0 +1,137 @@
+.header {
+  position: relative;
+  width: 100%;
+  top: 0;
+  left: 0;
+  transition: all 0.3s ease-in-out;
+  padding: 15px 0;  
+}
+
+.header.sticky {
+  position: sticky;
+  background: #fff;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  width: 100%;
+  padding: 0px 0; 
+  animation: slideDown 0.3s ease-in-out;
+  height: 105px;
+  
+  
+}
+
+/* .navbar-logo img {
+  width: 110px;
+} */
+
+/* .navbar__menu ul {
+  gap: 15px;
+} */
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .cart-box {
+   display: none;
+   
+  }
+  .registerfood{
+  padding-top: 25px;
+  }
+ .mobileview{
+margin-bottom: 25px;
+ 
+ }
+ .header.sticky{
+ padding-top: 2px;
+ padding-bottom: -10px;
+ }
+}
+
+
+/* register page css */
+
+.patner{
+ box-shadow: 0px 0px 5px 0px lightgray;
+ padding: 20px;
+ border-radius: 5px;
+}
+
+
+.whats-float {
+  position: fixed;
+  transform: translate(108px, 0px);
+  top: 85%;
+  right: 0;
+  width: 150px;
+  overflow: hidden;
+  background-color: #25d366;
+  color: #fff;
+  border-radius: 2px 0 0 2px;
+  z-index: 10;
+  transition: all 0.5s ease-in-out;
+  vertical-align: middle;
+}
+
+.whats-float a span {
+  color: white;
+  font-size: 15px;
+  padding-top: 8px;
+  padding-bottom: 10px;
+  position: absolute;
+  line-height: 16px;
+  font-weight: bolder;
+  padding-left: 50px;
+}
+
+.whats-float i {
+  font-size: 30px;
+  color: white;
+  line-height: 30px;
+  padding: 10px;
+  transform: rotate(0deg);
+  transition: all 0.5s ease-in-out;
+  text-align: center;
+}
+
+.whats-float:hover {
+  color: #ffffff;
+  transform: translate(0px, 0px);
+}
+
+.whats-float:hover i {
+  transform: rotate(360deg);
+}
+
+
+.icon{
+border-radius: 50px;
+border: 1px solid black;
+justify-content: center;
+align-items: center;
+color: white;
+padding: 10px;
+font-size: 20px;
+background-color: #236357;
+transition: all 0.3s ease-in-out;
+
+}
+
+.icon:hover {
+  background-color: #ffc107;
+  color: white;
+  transform: scale(1.1);
+}
+
+* {
+  text-decoration: none !important; 
+}
+
+
